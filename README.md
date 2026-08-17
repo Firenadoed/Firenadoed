@@ -1,4 +1,4 @@
-# Hi, I'm Rohan 👋
+# Hi, I'm Rohan 
 
 ### 💻 Computer Science Student | Full-Stack Developer
 
@@ -10,24 +10,17 @@ Currently learning and building projects with modern technologies.
 
 ## 🛠️ Tech Stack
 
-**Languages**
-- PHP
-- JavaScript / TypeScript
-- Python
-- C++
-- SQL
+### Languages
 
-**Frameworks & Tools**
-- Laravel
-- React
-- Next.js
-- React Native
-- Tailwind CSS
-- Supabase
-- Docker
-- Git
-- n8n
+[![Languages](https://skillicons.dev/icons?i=php,js,ts,python,cpp)](https://skillicons.dev)
 
+### Frameworks
+
+[![Frameworks](https://skillicons.dev/icons?i=laravel,react,nextjs,reactnative)](https://skillicons.dev)
+
+### Tools & Platforms
+
+[![Tools](https://skillicons.dev/icons?i=tailwind,supabase,mongodb,postgres,docker,git,n8n)](https://skillicons.dev)
 ---
 
 ## 🚀 Featured Projects
