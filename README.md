@@ -1,6 +1,6 @@
 # Hi, I'm Rohan 
 
-### 💻 Computer Science Student | Full-Stack Developer
+### Computer Science Student | Full-Stack Developer
 
 I'm a Computer Science student interested in **web development, software engineering, cloud technologies, and AI/ML**.
 
